@@ -1,0 +1,58 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Mac / Windows junk
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Data files (optional)
+# =========================
+# Uncomment if you don't want to upload raw data
+# *.csv
+# *.xlsx
+
+# =========================
+# Matplotlib outputs
+# =========================
+*.png
+*.jpg
+*.jpeg
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.bak
